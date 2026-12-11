@@ -1,0 +1,16 @@
+<p>comp-a works!</p>
+
+<p>Counter Global: {{ counterService.counter }}</p>
+<button (click)="counterService.increment()">Global erhöhen</button>
+<button (click)="counterService.decrement()">Global verringern</button>
+
+<p>
+  Counter Lokal: {{ counterServiceLokal.counter }} (Wird beim Initialisieren des Services gesetzt
+  und beim verlassen der Komponente wieder zurückgesetzt)
+</p>
+<button (click)="counterServiceLokal.incrementLokal()">Lokal erhöhen</button>
+<button (click)="counterServiceLokal.decrementLokal()">Lokal verringern</button>
+
+<p>Counter A (global gespeichert): {{ counterService.counts()[key] }}</p>
+<button (click)="counterService.incrementFor(key)">A erhöhen</button>
+<button (click)="counterService.decrementFor(key)">A verringern</button>

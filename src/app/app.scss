@@ -1,0 +1,71 @@
+$page-width: 1100px;
+
+.site-header {
+  background-color: var(--paper-raised);
+  border-bottom: var(--border-hair) solid var(--line);
+}
+
+.tabs {
+  display: flex;
+  max-width: $page-width;
+  margin-inline: auto;
+  padding-inline: var(--space-6);
+}
+
+.tabs__item {
+  flex: 1;
+  padding: var(--space-6) var(--space-3) calc(var(--space-6) - 4px);
+  text-align: center;
+  white-space: nowrap;
+  text-decoration: none;
+
+  /* Brand "label" style: mono, uppercase, letter-spaced */
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--steel);
+
+  border-bottom: 4px solid transparent;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+
+  &:hover {
+    color: var(--ink);
+    background-color: var(--fog);
+  }
+
+  /* Brand focus ring: 2px gap, then 2px ring */
+  &:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+
+  /* Active tab: ink text with the single signal-yellow accent bar */
+  &--active {
+    color: var(--ink);
+    border-bottom-color: var(--signal);
+  }
+}
+
+.content {
+  max-width: $page-width;
+  margin-inline: auto;
+  padding: var(--space-12) var(--space-6);
+}
+
+@media (max-width: 600px) {
+  .tabs {
+    padding-inline: 0;
+  }
+
+  .tabs__item {
+    padding-inline: var(--space-1);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+  }
+}

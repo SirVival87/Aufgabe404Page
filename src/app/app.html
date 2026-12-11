@@ -1,0 +1,25 @@
+<header class="site-header">
+  <nav class="tabs" aria-label="Hauptnavigation">
+    <a
+      class="tabs__item"
+      routerLink="/"
+      routerLinkActive="tabs__item--active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      Startseite
+    </a>
+    <a class="tabs__item" routerLink="/components/comp-a" routerLinkActive="tabs__item--active">
+      Component A
+    </a>
+    <a class="tabs__item" routerLink="/components/comp-b" routerLinkActive="tabs__item--active">
+      Component B
+    </a>
+    <a class="tabs__item" routerLink="/components/comp-c" routerLinkActive="tabs__item--active">
+      Component C
+    </a>
+  </nav>
+</header>
+
+<main class="content">
+  <router-outlet />
+</main>

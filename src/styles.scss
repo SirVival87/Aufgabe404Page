@@ -1,0 +1,40 @@
+/* Kolb Group brand tokens (colors, spacing, fonts), copied from the brand guide. */
+@use './brand/tokens';
+
+$primary: #4b3f4d;
+$secondary: #bb9f84;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--ink);
+  background-color: var(--paper);
+}
+
+h1 {
+  margin: 0 0 var(--space-4);
+  font-family: var(--font-display);
+  font-size: 44px;
+  line-height: 0.98;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+button {
+  color: $secondary;
+  font-size: 16px;
+  background-color: $primary;
+  border: 2px solid $secondary;
+  border-radius: 5px;
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+}
