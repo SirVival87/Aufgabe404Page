@@ -38,7 +38,13 @@ export class CounterService {
   resetComponent(key: CounterKey) {
     this.counts.set({ ...this.counts(), [key]: 0 });
   }
+
+  /**Adds amount: value via input to global counter */
+  incrementInput(amount: number) {
+    this.counter += amount;
+  }
 }
+
 export class CounterServiceLokal {
   counter = 0;
 
